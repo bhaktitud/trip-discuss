@@ -1,0 +1,22 @@
+{
+  "private": true,
+  "name": "trip-discuss",
+  "version": "1.0.0",
+  "description": "Group Trip Platform monorepo",
+  "main": "dist/index.js",
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "backend:dev": "npm --workspace backend run dev",
+    "backend:build": "npm --workspace backend run build",
+    "backend:start": "npm --workspace backend run start",
+    "frontend:dev": "npm --workspace frontend run dev",
+    "frontend:build": "npm --workspace frontend run build",
+    "frontend:test": "npm --workspace frontend run test",
+    "dev:all": "./run-all.sh"
+  },
+  "license": "MIT",
+  "type": "commonjs"
+}
